@@ -1,0 +1,521 @@
+---
+
+title: Momentum Indicators
+description: Understanding the concept of momentum and how to measure it
+keywords: momentum, momentum indicators, rate of change, momentum trading
+---
+
+
+## Overview
+
+In physics, “momentum” describes an object’s **direction and speed** of motion;
+in financial markets, “momentum” describes the **speed and persistence** of price **rises/falls**.
+
+Intuitively:
+
+> Not just “how much it moved,”
+> but “**how fast it’s moving, and whether it’s still accelerating**.”
+
+If trend indicators (like moving averages) answer:
+
+* “**Is the overall direction up or down?**”
+
+Then momentum indicators answer more:
+
+* “**Is this upward/downward drive getting stronger, or getting weaker?**”
+
+The value of learning momentum indicators lies in:
+
+* Helping judge **how strong a trend is**, and whether it has “follow-through”
+* Observing whether a trend is **decelerating**, providing early awareness of potential turning zones
+* Designing **trend-following** or **strength-keeps-strength** strategies (momentum trading)
+
+This section focuses on the most fundamental momentum ideas:
+
+* Defining momentum using “price differences”
+* Interpreting momentum via the **zero line, strength changes, and divergence**
+* Some simple practical design ideas
+
+---
+
+## Momentum Principles
+
+### Momentum Calculation
+
+The most basic definition of momentum is very plain:
+
+> **Current price − price N periods ago = momentum value**
+
+On a daily chart, the formula for **N-day momentum** is:
+
+```text
+Momentum(N) = Current close − Close N days ago
+            = P(t) − P(t − N)
+```
+
+Example:
+A stock’s current close is 12, and it was 10 five days ago:
+
+* 5-day momentum = 12 − 10 = +2
+
+Meaning:
+
+* **Positive**: current price is higher than N days ago → overall up over these N days
+* **Negative**: current price is lower than N days ago → overall down over these N days
+* **Larger absolute value**: stronger move (up or down) → stronger momentum
+
+#### Rate of Change (ROC)
+
+Sometimes we care more about the **percentage change** (rather than absolute amount),
+so we introduce **Rate of Change (ROC)**:
+
+```text
+ROC(N) = [P(t) ÷ P(t − N) − 1] × 100%
+```
+
+Example:
+
+* Current price: 12
+* Price N days ago: 10
+
+Then:
+
+* ROC(5) = (12 ÷ 10 − 1) × 100% = 20%
+
+ROC is essentially “the total % change over the last N days.”
+
+Many platforms plot momentum or ROC as a line that **oscillates above and below the 0 axis**—
+this is the most original, simplest form of a momentum indicator.
+
+#### Choosing the Lookback N
+
+* Smaller N (e.g., 5, 10):
+
+  * More sensitive; very responsive to short-term price changes
+  * More signals, but also more noise
+* Larger N (e.g., 20, 30):
+
+  * Smoother; fewer false signals
+  * But more “a beat late”
+
+Typically:
+
+* Short-term traders: focus on 5/10-day momentum
+* Swing traders: focus on 10/20-day momentum
+* Trend / medium-to-long term: use larger N, or weekly momentum
+
+---
+
+### Interpreting Momentum
+
+Once plotted, momentum becomes a curve oscillating around the **0 axis**.
+The most basic interpretation revolves around two points:
+
+* The **zero line (0 axis)**
+* **Divergence**
+
+#### 1. What the Zero Line Means
+
+Using **Momentum(N) = P(t) − P(t − N)**:
+
+* When momentum **> 0**:
+
+  * Current price > price N days ago → overall **up** over N days
+* When momentum **< 0**:
+
+  * Current price < price N days ago → overall **down** over N days
+* When momentum **crosses the 0 axis**:
+
+  * The direction of the N-day move **switches**
+
+So:
+
+* **Momentum crossing above 0**:
+
+  * Can be viewed as **shifting from “mostly down” to “mostly up”** over that window
+* **Momentum crossing below 0**:
+
+  * Can be viewed as shifting from “mostly up” to “mostly down”
+
+Notes:
+
+* Zero-line crossings are **confirmation signals** and inherently lag a bit;
+* Short-lookback momentum crosses 0 frequently → combine with trend filters and other tools.
+
+#### 2. Momentum Strength and Trend “Acceleration/Deceleration”
+
+Momentum is not only about the sign (positive/negative), but also the **direction of change in its magnitude**:
+
+* In an uptrend:
+
+  * Momentum **increasing (positive values rising)** → the advance is accelerating
+  * Momentum still positive but **starting to fall** → still rising, but the “drive” is weakening
+* In a downtrend:
+
+  * Momentum **decreasing (negative values with larger absolute magnitude)** → the decline is accelerating
+  * Momentum still negative but **the drop is shrinking** → downside is slowing
+
+In other words:
+
+> Momentum is a quantitative approximation of “trend slope”:
+> the steeper the slope, the larger the momentum;
+> when the slope starts flattening, momentum “cools off” first.
+
+That’s why momentum is often used to:
+
+* Help judge whether a trend is **fading**
+* Provide **early warning** of potential turning zones
+
+#### 3. Divergence
+
+**Momentum divergence** is a crucial concept in momentum analysis.
+
+Typical types:
+
+* **Bearish Divergence**:
+
+  * Price: makes a higher high (second high > first high)
+  * Momentum: fails to make a higher high or even declines (second momentum peak ≤ first)
+  * Meaning:
+
+    * Price makes a new high, but the “engine” doesn’t keep up
+    * The uptrend faces **exhaustion/deceleration** risk → a potential top warning
+
+* **Bullish Divergence**:
+
+  * Price: makes a lower low (second low < first low)
+  * Momentum: fails to make a lower low or turns higher
+  * Meaning:
+
+    * Price makes a new low, but the “downward drive” is weakening
+    * The downtrend may be nearing an **exhaustion/reversal zone**
+
+Important reminder:
+
+> Divergence is a **risk/opportunity hint**, not a guarantee of immediate reversal.
+> Divergence can persist for a while before the market finally turns, or it can be “corrected” by a renewed acceleration.
+
+So in practice, divergence should be treated as:
+
+* A signal to **raise alertness, tighten risk, and prepare a plan**
+  rather than an instant “all-in reverse” trigger.
+
+---
+
+## Core Concepts
+
+### 1. Momentum ≠ Trend, But Closely Related
+
+Trend answers:
+
+* Is price **generally moving up, down, or sideways**?
+
+Momentum answers:
+
+* Is the current trend **accelerating or decelerating**?
+* What is the short-term “slope” like?
+
+A simple relationship:
+
+> Trend is the “route,” momentum is the “speed.”
+
+So:
+
+* Where there is **no trend** (pure chop), momentum whips around and has limited value;
+* Where there is a trend, momentum can:
+
+  * Help you identify strong trends (high momentum)
+  * Help you see whether the trend is entering an **“aging phase”** (momentum weakening, divergence)
+
+### 2. Momentum Indicators Tend to Be “Slightly Leading”—But Also Noisier
+
+Compared with heavily lagging indicators like MAs,
+momentum focuses on **price differences / rates of change**, so it’s **more sensitive**:
+
+* Sometimes momentum turns **before** price truly turns → it can feel “a bit leading”
+* But this also means:
+
+  * Momentum is more affected by noise
+  * You’ll see many false signals that don’t become real turning points
+
+Therefore:
+
+* “Slight leading” is both an advantage and a trap
+* A better approach is:
+
+  * Use momentum for **early warning + auxiliary confirmation**, not as the sole driver
+
+### 3. Lookback and Style: Momentum Must Match Your Timeframe
+
+* Short-term N (e.g., 5, 10):
+
+  * Better for intraday to T+few-day trades
+  * Fast swings, dense signals
+* Medium N (e.g., 10, 20):
+
+  * Suitable for swing trading, filtering some short-term noise
+* Larger cycles (weekly momentum, etc.):
+
+  * Suitable for medium/long-term trend judgment and asset allocation
+
+**Do not**:
+
+* Use 5-day momentum to manage a position you plan to hold for months;
+* Or use weekly momentum to time intraday scalps.
+
+Timeframes must be **consistent end-to-end**.
+
+### 4. Momentum Is a “Family,” Not a Single Indicator
+
+Many familiar indicators are strongly related to momentum, such as:
+
+* ROC (Rate of Change)
+* RSI (Relative Strength Index)
+* Stochastic Oscillator
+* MACD’s DIF (fast line) is essentially the difference between EMAs (with momentum characteristics)
+
+They all start from **“how fast price changes,”**
+then apply different degrees of smoothing, normalization, and bounding (e.g., 0–100).
+
+Once you understand the raw momentum concept, these become much clearer:
+
+> They are essentially **different flavors of momentum + different smoothing methods**.
+
+---
+
+## Practical Applications
+
+### Case 1: Trend Filter + Momentum Confirmation
+
+**Scenario:**
+
+* Use the 20-day MA to judge the medium-term trend
+* Use a 10-day momentum indicator to confirm trend strength
+
+**Illustrative rules:**
+
+1. Consider longs only when price is **above the 20-day MA**;
+2. Within an uptrend context:
+
+   * If 10-day momentum turns from negative to positive and **crosses above 0** → treat as bulls regaining control; consider entry/add;
+   * If 10-day momentum turns from positive to negative and **crosses below 0** → treat as the current bullish impulse being exhausted; consider trimming/raising caution.
+
+Benefits:
+
+* Avoid going long just because momentum is positive while the **major trend is down** (trend-first)
+* Use zero-line crossings to help read **“attack/defense rhythm”** within the trend
+
+---
+
+### Case 2: Using Momentum Divergence as a “Close-the-Umbrella” Signal
+
+**Scenario:**
+
+* A stock rises from 20 to 35 in a steady uptrend
+* You’ve been holding long, using MAs/trendlines for protection
+* Daily momentum (e.g., 10-day) forms:
+
+  * Price: high A at 32, high B at 35 (new high)
+  * Momentum: momentum at A is higher; momentum at B is noticeably weaker (bearish divergence)
+
+**Response idea:**
+
+* No need to liquidate immediately, but treat divergence as a **“close-the-umbrella signal”**:
+
+  1. If you originally planned to hold longer term:
+
+     * Take **partial profits** to lock in some gains;
+     * Move protective stops closer to price.
+  2. If later you see:
+
+     * A high-volume long bearish candle breaking key MA/support
+     * Momentum dropping quickly from a high level toward 0 or below
+       → then reduce further / exit.
+
+Core idea:
+
+> Divergence tells you “the climb may be nearing the top,”
+> but where you “get off the slope” depends on your risk/reward trade-off.
+
+---
+
+### Case 3: Momentum Screening for Strong Names (Strength Keeps Strength)
+
+Momentum can be viewed not only as a time series (one instrument over time),
+but also as a **cross-sectional** comparison (across instruments):
+
+**Simplified example:**
+
+* You have a basket of stocks/futures instruments
+* Compute each instrument’s **N-day ROC**
+* Rank them:
+
+  * Select the top **20% by ROC** as “strong candidates”
+  * Then further filter by trend, patterns, etc.
+
+Logic:
+
+* The “strength keeps strength” momentum effect has statistical support in many markets (especially short-to-medium term)
+* Using momentum for **screening**
+  helps you focus on “horses already running,” rather than trying to bottom-fish every day
+
+Of course:
+
+* A real “momentum selection strategy” must also consider:
+
+  * Drawdown control
+  * Rebalancing frequency
+  * Transaction costs
+* This case is only a framework idea.
+
+---
+
+## FAQs
+
+### Q1: If momentum is very high, should I always chase? Could I be buying the top?
+
+High momentum means:
+
+* The market has **moved strongly up (or down) recently**;
+* It’s one hallmark of a **strong trend**.
+
+But strong trends have two faces:
+
+* Trend-followers say: **“strength keeps strength—chase it”**
+* Counter-trend traders say: **“it’s too extended—pullback/top soon”**
+
+Reality:
+
+* Some high-momentum moves last a long time—chasing can still be profitable
+* Others reverse shortly after you enter, causing large drawdowns
+
+A more practical approach:
+
+1. Check the **bigger trend**:
+
+   * If the higher-timeframe trend is newly starting or mid-stage,
+     high momentum is more likely a sign of “healthy trend.”
+   * If it’s been extended for a long time and momentum starts to “roll over at high levels,”
+     beware “thin air at the top.”
+2. Combine **location and structure**:
+
+   * Near major resistance/support and with high-level divergence → don’t chase blindly.
+   * Early in a breakout from an important pattern/range with volume + expanding momentum → more suitable for trend participation.
+
+In short:
+
+> High momentum itself is **neither a buy signal nor a sell signal**—
+> it describes trend strength.
+> Whether you chase depends on **trend stage + price level + risk control**.
+
+---
+
+### Q2: Once divergence appears, should I immediately trade the opposite direction?
+
+Not necessarily—and it’s often “too early.”
+
+Divergence means:
+
+* “Current trend momentum is weakening,”
+* **not** “the trend must turn right now.”
+
+What can happen:
+
+* After divergence appears:
+
+  * Price may make one more small high/low (“tail extension”) before reversing
+  * Or price may enter a long consolidation rather than a major reversal
+* In strong trends, divergence can be “corrected”:
+
+  * Momentum dips slightly and then expands again; price continues trending
+
+Practical suggestions:
+
+* Use divergence **information** to:
+
+  * Tighten stops, reduce position size
+  * Stop adding in the same direction
+  * Start closely monitoring other reversal signals
+* For “betting the reversal,” it’s better to wait for:
+
+  * Key support/resistance breaks
+  * MA system reversals
+  * Clearer price-action signals (patterns/candles) before acting.
+
+---
+
+### Q3: There are so many momentum indicators (ROC, RSI, MACD…). Which one should I use?
+
+Most momentum indicators share the same core:
+
+> Observe the **speed and magnitude of price change**,
+> then apply smoothing and normalization in different ways.
+
+Differences come from:
+
+* Calculation detail (difference vs. ratio vs. EMA differences, etc.)
+* Smoothing method and length
+* Visualization (0 axis vs. 50 axis vs. 0–100 range)
+
+For most traders:
+
+* You **don’t need a whole pile of momentum indicators at once**;
+* Pick **1–2** that you find intuitive, logically clear, and easy to turn into rules.
+
+Examples:
+
+* If you want the most raw and direct:
+  → Momentum / ROC
+* If you want “overbought/oversold” on a 0–100 scale:
+  → RSI, Stochastic-type indicators
+* If you want a blend with trend/MA concepts:
+  → MACD (a trend indicator with momentum characteristics)
+
+The key isn’t “which is most magical,”
+but “whether you truly understand what it computes and can write clear entry/exit rules.”
+
+---
+
+## Summary
+
+* **Momentum indicators** focus on the **speed and direction** of price change over a period,
+  supplementing trend analysis with “strength” information.
+* The most basic calculations:
+
+  * Momentum: `P(t) − P(t − N)`
+  * Rate of Change (ROC): `[P(t) ÷ P(t − N) − 1] × 100%`
+* Core interpretation revolves around:
+
+  * **Zero line**: crossing above/below signals a switch in N-period direction
+  * **Strength changes**: expanding/contracting momentum = trend acceleration/deceleration
+  * **Divergence**: price makes new highs/lows while momentum doesn’t → warning of trend exhaustion
+* Common practical uses:
+
+  * Combine with trend tools (e.g., MAs) for **trend filtering + momentum confirmation**
+  * Use divergence as a signal to **trim/tighten risk controls**
+  * Use momentum for **screening strong candidates** in stock/asset selection
+* Must remember:
+
+  * Momentum is a **descriptive tool**, not a standalone “predictor”
+  * Best used as **decision support + risk warning**,
+    combined with trend, price levels, patterns, volume, etc.
+
+One sentence:
+
+> Trend tells you “which way it’s going,”
+> momentum tells you “how fast it’s going—and how long it might keep going.”
+
+---
+
+## Further Reading
+
+* Related resource links
+
+  * Beginner articles and videos in investor-education centers of major brokers/futures firms on “momentum indicators,” “ROC,” and momentum-type indicators like RSI and MACD can be paired with hands-on chart practice.
+  * Sections on *Momentum Indicators*, *Rate of Change (ROC)*, and *RSI* on technical analysis learning sites often include formulas and example charts.
+
+* Recommended books or articles
+
+  * *Technical Analysis of the Financial Markets* — John J. Murphy
+    Provides systematic discussion of momentum, oscillators (RSI, Stochastics, etc.), and how to combine them with trend tools—an essential reference for understanding the momentum family.
+  * Chapters on “time-series momentum” and “cross-sectional momentum effects” in systematic/quant trading books can help you understand momentum’s role in asset selection and risk control from a more statistical and strategy-building perspective.

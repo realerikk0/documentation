@@ -27,6 +27,7 @@
                   "zh/documentation/stock-analysis",
                   "zh/documentation/news-market",
                   "zh/documentation/advanced"
+                  
                 ]
               },
               {
@@ -43,6 +44,11 @@
               {
                 "group": "交易入门",
                 "pages": [
+                  "zh/learn/why-quantitative-investing",
+                  "zh/learn/how-ai-makes-decisions",
+                  "zh/learn/comparison-traditional-vs-quantitative",
+                  "zh/learn/reading-market-language",
+                  "zh/learn/comprehensive-faq",
                   "zh/knowledge/market-trading-101/market-types",
                   "zh/knowledge/market-trading-101/basic-terms",
                   "zh/knowledge/market-trading-101/trading-hours",
@@ -184,12 +190,123 @@
             ]
           },
           {
-            "tab": "Knowledge",
+            "tab": "Investment Knowledge",
             "groups": [
               {
-                "group": "Investment Knowledge",
+                "group": "Trading Basics",
                 "pages": [
-                  "en/learn/why-quantitative-investing"
+                  "en/learn/why-quantitative-investing",
+                  "en/learn/how-ai-makes-decisions",
+                  "en/learn/comparison-traditional-vs-quantitative",
+                  "en/learn/reading-market-language",
+                  "en/learn/comprehensive-faq",
+                  "en/knowledge/market-trading-101/market-types",
+                  "en/knowledge/market-trading-101/basic-terms",
+                  "en/knowledge/market-trading-101/trading-hours",
+                  "en/knowledge/market-trading-101/market-participants"
+                ]
+              },
+              {
+                "group": "Fundamental Analysis",
+                "pages": [
+                  "en/knowledge/fundamentals/macro-indicators",
+                  "en/knowledge/fundamentals/industry-analysis",
+                  "en/knowledge/fundamentals/financial-statements",
+                  "en/knowledge/fundamentals/valuation-methods"
+                ]
+              },
+              {
+                "group": "Chart Analysis",
+                "pages": [
+                  "en/knowledge/charts/chart-types",
+                  "en/knowledge/charts/candlestick",
+                  "en/knowledge/charts/timeframes"
+                ]
+              },
+              {
+                "group": "Trend Analysis",
+                "pages": [
+                  "en/knowledge/trends/what-is-trend",
+                  "en/knowledge/trends/support-resistance",
+                  "en/knowledge/trends/trendlines",
+                  "en/knowledge/trends/channels",
+                  "en/knowledge/trends/retracements",
+                  "en/knowledge/trends/speed-lines",
+                  "en/knowledge/trends/fan-lines",
+                  "en/knowledge/trends/internal-trendlines",
+                  "en/knowledge/trends/reversal-days",
+                  "en/knowledge/trends/gaps"
+                ]
+              },
+              {
+                "group": "Pattern Recognition",
+                "pages": [
+                  "en/knowledge/patterns/reversal-patterns",
+                  "en/knowledge/patterns/continuation-patterns",
+                  "en/knowledge/patterns/gap-patterns"
+                ]
+              },
+              {
+                "group": "Trading Volume and Open Interest",
+                "pages": [
+                  "en/knowledge/volume/trading-volume",
+                  "en/knowledge/volume/open-interest",
+                  "en/knowledge/volume/climax-selling",
+                  "en/knowledge/volume/cot-report",
+                  "en/knowledge/volume/option-oi"
+                ]
+              },
+              {
+                "group": "Moving Averages",
+                "pages": [
+                  "en/knowledge/moving-averages/ma-basics",
+                  "en/knowledge/moving-averages/bollinger-bands",
+                  "en/knowledge/moving-averages/fibonacci-ma"
+                ]
+              },
+              {
+                "group": "Oscillators",
+                "pages": [
+                  "en/knowledge/oscillators/momentum",
+                  "en/knowledge/oscillators/roc",
+                  "en/knowledge/oscillators/moving-average-oscillator",
+                  "en/knowledge/oscillators/rsi",
+                  "en/knowledge/oscillators/stochastic",
+                  "en/knowledge/oscillators/williams-r",
+                  "en/knowledge/oscillators/when-effective",
+                  "en/knowledge/oscillators/macd",
+                  "en/knowledge/oscillators/sentiment"
+                ]
+              },
+              {
+                "group": "Risk and Capital Management",
+                "pages": [
+                  "en/knowledge/risk-management/investment-risks",
+                  "en/knowledge/risk-management/risk-tolerance",
+                  "en/knowledge/risk-management/stop-loss-take-profit",
+                  "en/knowledge/risk-management/risk-reward-ratio",
+                  "en/knowledge/risk-management/position-sizing",
+                  "en/knowledge/risk-management/diversification",
+                  "en/knowledge/risk-management/scaling",
+                  "en/knowledge/risk-management/equity-curve"
+                ]
+              },
+              {
+                "group": "Trading System Building",
+                "pages": [
+                  "en/knowledge/trading-system/building-system"
+                ]
+              },
+              {
+                "group": "Elliott Wave Theory",
+                "pages": [
+                  "en/knowledge/elliott-wave/overview",
+                  "en/knowledge/elliott-wave/corrective-waves",
+                  "en/knowledge/elliott-wave/alternation",
+                  "en/knowledge/elliott-wave/channels",
+                  "en/knowledge/elliott-wave/wave-four",
+                  "en/knowledge/elliott-wave/fibonacci-ratios",
+                  "en/knowledge/elliott-wave/time-targets"
                 ]
               }
             ]
@@ -211,7 +328,7 @@
         },
         {
           "anchor": "FAQ",
-          "href": "https://docs.openstrat.ai/zh/faq/user",
+          "href": "https://docs.openstrat.ai/en/faq/user",
           "icon": "circle-question"
         }
       ]
