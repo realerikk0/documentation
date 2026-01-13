@@ -1,0 +1,407 @@
+---
+
+title: Position Sizing Strategies
+description: Learn scientific position sizing methods
+keywords: position sizing, fixed fraction, Kelly criterion, money management
+
+---
+
+
+
+## Overview
+
+Many people focus all their energy on “what to buy” and “when to buy,” but rarely think seriously about “**how much to buy**.”
+Yet in professional trading, what often determines whether you can survive long-term is not directional calls, but **position sizing**.
+
+A simple way to think about it:
+
+> **Position sizing = how much money you use to take a single risk + how you distribute those risks across the entire account.**
+
+Even with the same trading strategy:
+
+* If sizing is too large: a few consecutive losses can cripple the account;
+* If sizing is reasonable: even after several losses in a row, you still have a chance to recover and keep participating.
+
+This section uses several common methods (fixed fraction, Kelly criterion, pyramid adding) to help you build these abilities:
+
+* Before placing an order, know: **how much you can lose at most if you’re wrong**
+* Over the long run, see clearly: **whether your equity curve is controllable and tolerable**
+* Learn to **scale gains reasonably** when the trend is favorable, rather than going all-in or repeatedly going all-in.
+
+## Position Sizing Methods
+
+### Fixed Fraction Method
+
+The fixed fraction method means:
+
+> Each trade risks a fixed percentage of total account equity (rather than sizing randomly).
+
+The most commonly cited is the **2% rule**:
+
+> **Maximum loss per trade should not exceed 2% of account equity.**
+> (More conservative: 1%; more aggressive: 3%; the core idea is the same.)
+
+#### 1. How to use the 2% rule
+
+Assume:
+
+* Total account equity: 100,000
+* Max risk per trade: 2% → 2,000
+
+You plan to go long a stock:
+
+* Entry price: 10
+* Stop price: 9
+* Risk per share = 10 − 9 = 1
+
+Under the 2% rule, position size is:
+
+> **Shares = max loss per trade ÷ risk per share**
+> = 2,000 ÷ 1 = 2,000 shares
+
+Meaning:
+
+* If price hits the stop from 10 down to 9,
+* Total loss ≈ 2,000, which is 2% of the account—within tolerance.
+
+**Note**:
+As account equity changes (profits or losses), the absolute amount of “2%” changes too. This is an **adaptive** sizing method:
+
+* After profits → the risk base grows → the position cap naturally increases
+* After losses → the risk base shrinks → the cap automatically decreases, effectively “forced slowing down”
+
+#### 2. Advantages of the fixed fraction method
+
+* Simple and easy to execute;
+* Built-in “risk brake”—automatically reduces damage during losing streaks;
+* Great for beginners and small/medium accounts, preventing emotional oversized bets.
+
+---
+
+### Kelly Criterion
+
+The **Kelly criterion** is a tool for calculating a **theoretically optimal fraction** of capital to wager, aiming to maximize long-run growth rate in repeated bets.
+
+A common simplified form is:
+
+> **f* = p − (1 − p) ÷ R**
+
+Where:
+
+* **f***: suggested fraction to allocate (full Kelly)
+* **p**: win probability (win rate)
+* **R**: payoff ratio (average win ÷ average loss)
+* **1 − p**: loss probability
+
+#### 1. Example
+
+Suppose your strategy statistics are:
+
+* Win rate: 50% (p = 0.5)
+* Payoff ratio: average win 2, average loss 1 (R = 2)
+
+Plug in:
+
+> f* = 0.5 − (1 − 0.5) ÷ 2
+> = 0.5 − 0.5 ÷ 2
+> = 0.5 − 0.25
+> = 0.25
+
+Meaning:
+**Theoretically you could allocate 25% of capital to this class of trades** to maximize long-run growth in repeated plays.
+
+#### 2. Why live trading rarely uses “full Kelly”
+
+In real trading, full Kelly has several issues:
+
+1. **Uncertain parameters**
+
+   * Win rate and payoff ratio are based on historical stats; the future won’t match perfectly;
+   * If realized win rate is lower than estimated, full Kelly becomes overly aggressive.
+
+2. **Very large volatility**
+
+   * Full Kelly optimizes “maximum long-run growth,”
+   * but interim drawdowns can be brutal—hard to endure psychologically.
+
+3. **Error amplification**
+
+   * You assume a 55% win rate, but reality is 48%;
+   * With large sizing, those few percentage points can be the difference between survival and ruin.
+
+So in practice it’s more common to use:
+
+* **Half Kelly (1/2 Kelly)**:
+  apply a 50% haircut to f*, e.g., 12.5% instead of 25% in the example.
+* **Or even quarter Kelly**: further reducing volatility.
+
+> The Kelly criterion is better used as a reference for
+> **“roughly where the position size ceiling might be”**, rather than a rigid instruction to execute precisely.
+
+---
+
+### Pyramid Adding
+
+Pyramid adding is a **trend-following add-on** strategy. Its core idea is:
+
+> **Only add to positions when you’re already profitable, and add smaller amounts each time.**
+
+Imagine stacking “bricks” upward in a trend:
+the base position is largest, and each higher layer is smaller—like a pyramid.
+
+#### 1. Basic principles of pyramid adding
+
+1. **Only add when you have unrealized profits**
+
+   * Build an initial position;
+   * After price moves in your favor, add another layer;
+   * Never add while losing (that is **averaging down / martingale**, a completely different idea).
+
+2. **Each add is smaller than the last**
+
+   * Initial position largest, e.g., 50%;
+   * First add 30%;
+   * Second add 20%;
+     forming an “inverted triangle” of increments to avoid becoming more aggressive as price rises.
+
+3. **Raise the overall stop level in tandem**
+
+   * As profits expand, move the overall stop up (long) or down (short);
+   * Even if the trend reverses suddenly, you preserve part of the accumulated gains.
+
+#### 2. A concrete example
+
+Suppose you’re bullish on a stock’s swing trend:
+
+* Maximum planned capital: 100,000
+* Initial entry: 10
+
+Add plan:
+
+1. **Initial entry**
+
+   * Buy 50,000 at 10 (5,000 shares),
+   * Set initial stop: 9.
+
+2. **Price rises to 11 (+10%)**
+
+   * Trend is validated; unrealized profit is meaningful;
+   * Add 30,000 (about 2,727 shares);
+   * Raise the overall stop to around 10 or 10.2 to lock in part of the profit.
+
+3. **Price rises further to 12**
+
+   * Add 20,000 more;
+   * Move the stop up again, e.g., near 11.
+
+Benefits:
+
+* Before the trend proves itself, **risk exposure isn’t too large**;
+* Later, you’re effectively using **market-given unrealized gains to “help you add”**;
+* When the trend ends and price pulls back, overall drawdown remains controllable.
+
+> Pyramid adding is about **“adding edge,” not “adding a bet.”**
+> In essence: **use profits to amplify profits, not losses to amplify losses.**
+
+## Core Concepts
+
+In position sizing, there are a few concepts you must always keep in mind:
+
+1. **Per-trade risk (R)**
+
+   * Determined via the stop:
+
+     * risk per trade = risk per share/contract × quantity
+   * Usually controlled as a percentage of the account, such as 1%–2%;
+   * This is the “base unit” of all position sizing methods.
+
+2. **Total risk exposure**
+
+   * Don’t look only at single trades—look at **total risk after stacking multiple positions**;
+   * For example, 5 positions at 2% risk each → total potential risk is already 10%;
+   * If positions are highly correlated (e.g., all tech stocks), concentration is even higher.
+
+3. **Drawdowns and survival**
+
+   * Oversized positions → a streak of stop-outs can create **very severe drawdowns**;
+   * The deeper the drawdown, the higher the return needed to recover, e.g.:
+
+     * down 50% requires +100% to break even;
+   * The first goal of position sizing is to ensure:
+
+     > **During bad-luck stretches, you can stay alive and keep going.**
+
+4. **Leverage and position sizing**
+
+   * Leverage is not mysterious—it simply means **exposure can exceed 100% of account equity**;
+   * Without strict sizing rules, leverage only magnifies swings:
+
+     * euphoric on the way up,
+     * liquidated on the way down.
+
+> In one sentence:
+> **Position sizing is not to suppress returns—it’s to make returns sustainable.**
+
+## Practical Application
+
+Below is a simple integrated example linking several methods together.
+
+### Case: Trend trading + 2% rule + pyramid adding
+
+Assumptions:
+
+* Account equity: 200,000
+* Use the 2% rule: max risk per trade = 4,000
+* Strategy: daily-chart trend breakouts, allowing trend-following adds.
+
+#### Step 1: Determine the initial position via the 2% rule
+
+A stock breaks out; you plan:
+
+* Entry: 20
+* Stop: 18
+* Risk per share = 2
+
+Then:
+
+> Max loss allowed = 4,000
+> Initial max shares = 4,000 ÷ 2 = 2,000 shares (= 40,000 notional)
+
+You may choose to start more conservatively, e.g.:
+
+* Buy 1,500 shares (30,000), leaving some capital for later adds.
+
+#### Step 2: Pyramid add after the trend is validated
+
+* Price rises from 20 to 22 with good action;
+* You add 1,000 shares (22,000) and raise the overall stop to around 20.
+
+At this point:
+
+* Total position: 2,500 shares
+* Average price slightly above 20
+* Even if it falls back and stops out near 20, the loss is no longer as large as the initially planned 4,000,
+  because the earlier leg and the add have accumulated some unrealized gain.
+
+If price continues to 24–25, you can add a smaller amount (e.g., 500 shares),
+while moving the stop higher again to lock in more profit.
+
+#### Step 3: Total risk control across multiple instruments
+
+Assume you run similar trades in 4 stocks at the same time:
+
+* Each stock’s **initial risk does not exceed 2%**;
+* Overall control:
+
+  * Before adding, total risk ≈ 4 × 2% = 8%;
+  * As trends move in your favor, **actual risk declines as stops are raised**.
+
+This way you can:
+
+* Potentially capture meaningful trend moves;
+* Without being “kicked out of the market” by a single wrong call.
+
+## FAQ
+
+### Q1: If my capital is small, should I still follow the 1%–2% rule? Isn’t it too conservative?
+
+Many people think: “I only have a few tens of thousands—if I don’t go big, how can I grow fast?”
+The issue is: **the smaller the capital, the weaker the ability to absorb hits**.
+
+For example:
+
+* With 20,000, a single 20% loss is 4,000;
+* Two or three such heavy losses in a row can break both your account and your psychology.
+
+Even with small capital, it’s recommended to:
+
+* control risk as a percentage, e.g., 2% or 3% per trade;
+* if you want to “speed up,” rely more on:
+
+  * improving strategy quality (win rate, payoff ratio);
+  * rather than simply stacking position size.
+
+> Small accounts can be a bit more aggressive, but that’s not the same as “YOLO.”
+
+---
+
+### Q2: Kelly can suggest very large size—why do many experts still apply a haircut?
+
+Three main reasons:
+
+1. **Real-world parameters are “fuzzy”**
+
+   * Win rate and payoff ratio change over time,
+   * and estimates from past data contain error.
+
+2. **Full Kelly drawdowns are huge**
+
+   * It’s great in long-run theory;
+   * but most people can’t endure the interim roller coaster.
+
+3. **Capital safety > theoretical optimality**
+
+   * For real trading,
+
+     > living long and growing steadily matters more than “max theoretical return.”
+
+So many traders:
+
+* treat Kelly as an **approximate upper bound**,
+* then execute at 1/2 or 1/3 of it.
+
+---
+
+### Q3: What’s the difference between pyramid adding and “buying more as it drops”?
+
+They are opposite in direction:
+
+* **Pyramid adding**:
+
+  * adds only on **profits**;
+  * if the trend fails, it stops out and leaves—no entanglement.
+
+* **Averaging down (cost averaging / Martingale)**:
+
+  * keeps adding on **losses**;
+  * hoping “it will come back someday.”
+
+The problem is:
+
+* If the trend truly reverses, averaging down can get deeper and deeper,
+
+  * eventually concentrating massive risk in one instrument;
+* Pyramid adding **expands the payoff only after the market proves you right**.
+
+> Simple memory:
+> **Add when you’re right, not when you’re wrong.**
+
+## Summary
+
+* The core of position sizing is to always know, for any trade and any period:
+
+  > “In the worst case, how much can I lose? Can I accept that outcome?”
+* The fixed fraction method (e.g., the 2% rule) is the best entry-level choice—simple and effective, greatly reducing blow-up probability;
+* The Kelly criterion helps roughly estimate a strategy’s **theoretical sizing ceiling**, but live trading should apply haircuts, prioritizing survival and drawdowns;
+* Pyramid adding is a technique to **amplify profits with the trend**, adding progressively only when you have unrealized gains and trend confirmation;
+* Per-trade risk, total risk exposure, and drawdown control are the three keywords you can never avoid in position sizing;
+* Remember:
+
+  > Position sizing won’t make you rich overnight, but it can dramatically reduce the probability of blowing up overnight—
+  > and that’s one of the lines separating professionalism from gambling.
+
+## Further Reading
+
+* Related resources:
+
+  * Articles and videos on **money management and position control** in investor-education sections of major brokers and fund companies;
+  * Practical discussions and cases in trading/quant communities for keywords like “position sizing,” “Kelly Criterion,” and “pyramid trading”;
+  * English sites such as Investopedia for entries on *Position Sizing* and *Kelly Criterion*.
+
+* Recommended books or articles:
+
+  * Van K. Tharp, *Trade Your Way to Financial Freedom* — systematic coverage of R-multiples, position sizing, and risk control; a classic entry text;
+  * Ralph Vince, *The Mathematics of Money Management* (some editions translated) — a professional book focused on money management and position control;
+  * *Way of the Turtle* — demonstrates building a mechanical trading system using fixed risk units, staged entries, and strict stops.
+
+---

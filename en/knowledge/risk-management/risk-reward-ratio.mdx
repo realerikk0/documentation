@@ -1,0 +1,307 @@
+---
+
+title: Simple Risk–Reward Ratio Calculation
+description: Master how to calculate and apply the risk–reward ratio
+keywords: risk–reward ratio, payoff ratio, R-multiple, expectancy
+
+---
+
+
+
+## Overview
+
+The risk–reward ratio (Risk-Reward Ratio), also called the **payoff ratio**, **odds**, refers to **the ratio between potential profit and potential loss in a single trade**.
+
+Simply put, before placing an order you ask yourself:
+
+> “If this trade is wrong, how much will I roughly lose? If it’s right, how much will I roughly make? Is it worth taking this risk?”
+
+Many people focus only on “how much I might make,” and ignore “how much I might lose,” which leads to:
+
+* Several small wins → one big loss gives it all back
+* A decent win rate → but the account still doesn’t grow
+
+Learning to calculate risk–reward helps you:
+
+* **Filter opportunities**: take only trades that are “worth the risk”
+* **Optimize stop-loss and take-profit placement**: build a sound trade structure, not gut feel
+* **Evaluate strategy quality with win rate**: use “expectancy” to judge whether a system can make money over the long run
+
+## Risk–Reward Calculation
+
+### Basic Formula
+
+In a trade, you typically define three prices:
+
+* Entry price: the price you plan to buy or sell
+* Stop price: the price where you admit you’re wrong and exit
+* Target price: the price where you take profit if you’re right
+
+Using a long trade (buy) as an example:
+
+* **Per-trade risk** = entry price − stop price
+* **Potential reward** = target price − entry price
+
+> **Risk–reward ratio** = potential reward ÷ per-trade risk
+
+A concrete numeric example:
+
+* Entry: 10
+* Stop: 9 (if wrong, lose at most 1 per share)
+* Target: 12 (if right, make about 2 per share)
+
+Then:
+
+* Per-trade risk = 10 − 9 = 1
+* Potential reward = 12 − 10 = 2
+* Risk–reward ratio = 2 ÷ 1 = **2:1** (also often written as payoff 1:2)
+
+Many trading books use **R-multiples**:
+
+* 1R = the per-trade risk
+* In the example: risk = 1R, potential reward = 2R
+
+So you can say:
+
+> “I’m willing to risk 1R on this trade to go for 2R.”
+
+### Reasonable Ratios
+
+In real markets, the risk–reward ratio won’t be the same every time, and it can’t be perfect forever.
+But a few practical rules of thumb are useful:
+
+1. **Avoid consistently trading 1:1 or worse**
+
+   * If you live near 1:1 long-term, you need a high win rate (e.g., 60%+) to make money; otherwise it’s easy to end up “working hard for nothing.”
+   * If you often see “lose 1, win 0.5,” even a decent win rate may not save you over time.
+
+2. **Common references: 1:2 and 1:3**
+
+   * Many traders set a **minimum standard** such as:
+
+     * at least **1:2** (risk 1 to make 2)
+     * ideally **1:3** or higher
+   * That way, even with an average win rate (e.g., 35%–45%), the system can still be profitable.
+
+3. **Bigger isn’t always better—make sure it’s “achievable”**
+
+   * Writing 1:5 or 1:10 on paper is easy, but if the target is so far away it’s rarely reached, it’s just **self-comfort**.
+   * A better approach: based on **historical volatility, support/resistance, and pattern structure**, set a target with a **reasonable probability of being hit**, and then check whether the risk–reward is good enough.
+
+> In one sentence:
+> **First set a sensible stop and target, then evaluate the risk–reward ratio—don’t force prices just to make the ratio look pretty.**
+
+### Expectancy Calculation
+
+Risk–reward ratio alone isn’t enough—you also need the **win rate**. Only together can you judge whether a system has a long-run edge.
+
+A common expectancy formula (measuring “average P&L per trade”):
+
+> **Expectancy E = win rate × average win − loss rate × average loss**
+
+Let:
+
+* win rate = *p*
+* loss rate = 1 − *p*
+* average win = *R* (e.g., payoff 1:2 means R = 2)
+* average loss = 1 (measured in 1R units)
+
+Then expectancy per unit risk:
+
+> **E_R = p × R − (1 − p) × 1**
+
+As long as **E_R > 0**, you have a statistical edge over the long run.
+
+Two examples:
+
+1. **Payoff 1:3, win rate 40%**
+
+   * R = 3, p = 0.4
+   * E_R = 0.4 × 3 − 0.6 × 1 = 1.2 − 0.6 = **+0.6R**
+
+   Meaning: over time, for every 1 unit of risk, you earn 0.6 units on average.
+
+2. **Payoff 1:1, win rate 60%**
+
+   * R = 1, p = 0.6
+   * E_R = 0.6 × 1 − 0.4 × 1 = 0.6 − 0.4 = **+0.2R**
+
+   Comparing the two:
+
+   * The second system has a higher win rate (60% vs 40%),
+   * But the first system has **higher expectancy** (0.6R vs 0.2R).
+
+> This is why:
+> **Don’t stare only at “win rate”—look at “payoff ratio” and “overall expectancy.”**
+
+## Core Concepts
+
+When using the risk–reward ratio, several key concepts should be clear:
+
+1. **Per-trade risk (risk unit, R-multiple)**
+
+   * Per-trade risk = (entry − stop) × position size
+   * It’s recommended to use **R** (Risk Unit) as a common yardstick, e.g.:
+
+     * “This trade lost 1R; that trade made 2R”
+   * This makes it easier to compare performance across instruments and timeframes.
+
+2. **Payoff ratio vs risk–reward ratio**
+
+   * In practice, these terms are often used interchangeably—they both describe: **average win / average loss** in one trade;
+   * Some people say “payoff 1:3,” others say “risk–reward 1:3.” Just understand the meaning—don’t over-fixate on terminology.
+
+3. **Expectancy and sample size**
+
+   * Expectancy is a **statistical concept**; it requires a meaningful number of trades;
+   * Drawing conclusions from 5 or 10 trades is unreliable—typically you need dozens or even hundreds of trades to validate.
+
+4. **Portfolio view, not obsession with a single trade**
+
+   * One trade can have a great risk–reward and still stop out; another can have an average ratio and still become a big winner;
+   * What matters is: **across a series of trades, does the total P&L match your intended structure and expectancy?**
+
+5. **The importance of execution**
+
+   * Even the best-looking payoff and expectancy fall apart if you don’t cut losses when you should or take profits when you should;
+   * Risk–reward isn’t for “filling a spreadsheet”—it’s to guide **disciplined execution**.
+
+## Practical Application
+
+Below is a concrete case linking the calculations to decision-making.
+
+### Case: A short-term stock trade
+
+Suppose you’re bullish on a short-term rebound and plan:
+
+* Entry: 20
+* Stop: 19 (stop if key support breaks)
+* Target: 23 (near a prior high, expected resistance)
+
+1. **Compute per-trade risk and potential reward**
+
+   * Per-trade risk = 20 − 19 = 1 per share
+   * Potential reward = 23 − 20 = 3 per share
+   * Risk–reward ratio = 3 ÷ 1 = **3:1** (or payoff 1:3, R = 3)
+
+2. **Estimate expectancy with win rate**
+
+   Suppose your historical records (or simulated backtests) suggest:
+
+   * Win rate about **35%** for this setup
+   * Payoff can be kept around **1:3**
+
+   Expectancy:
+
+   * p = 0.35, R = 3
+   * E_R = 0.35 × 3 − 0.65 × 1 = 1.05 − 0.65 = **+0.4R**
+
+   This implies:
+   even if you **lose more often than you win**, as long as you execute stops and targets consistently, the system can still have positive expectancy over time.
+
+3. **How to use it in entry decisions**
+
+   * If a trade offers only 1:1.2 or even 1:1, you can choose to **skip it** and wait for a better structure;
+   * If an opportunity offers 1:3 or better, even knowing the win rate isn’t high, you can participate—while **controlling position size**.
+
+4. **Position sizing illustration**
+
+   * Suppose you cap max loss per trade at 1% of total equity;
+   * Account equity = 100,000 → max loss per trade = 1,000;
+   * Per-share risk = 1 → max shares = 1,000.
+
+   Then regardless of outcome, you know:
+
+   > “Worst case is a 1% loss—acceptable.”
+
+With this process, each trade becomes **planned, measurable, and reviewable**, not just “buying because it looks good.”
+
+## FAQ
+
+### Q1: If my win rate is high, does that mean I’ll definitely make money?
+
+Not necessarily.
+
+If:
+
+* win rate is high, but you **win small and lose big** (e.g., win 1 unit, lose 3 units),
+* or one occasional large loss wipes out many small wins,
+
+then over time you can still lose money.
+
+To judge whether a system has an edge, you must combine:
+
+* **win rate**
+* **payoff ratio / risk–reward ratio**
+* **execution discipline** (whether stops and targets are actually followed)
+
+> Use expectancy:
+> as long as *p × R − (1 − p)* stays positive over time, even a modest win rate can be profitable.
+
+### Q2: Live prices are messy—how can I compute risk–reward in advance?
+
+True—prices move continuously, and you can’t predict an exact reversal at the target. But you can still:
+
+1. **Set “reasonable zones” based on structure**
+
+   * Stop: near the level where key support/resistance is decisively broken;
+   * Target: reference prior highs/lows, key resistance, Fibonacci levels, moving averages, etc.
+
+2. **Use planned prices to estimate risk–reward**
+
+   * Calculate using your planned entry, stop, and target;
+   * This isn’t to predict precisely, but to filter trades:
+
+     * **skip setups with poor risk–reward** in advance.
+
+3. **Adjust dynamically, but don’t arbitrarily expand risk**
+
+   * If the trade moves in your favor, raise the stop (trailing) and/or scale out;
+   * Avoid moving the stop **farther away** just to avoid taking a loss—this destroys the original risk control.
+
+### Q3: Does every trade have to be 1:3 to take it?
+
+Not “must,” but “the closer, the safer.”
+
+In real trading:
+
+* Some setups are excellent and can be 1:4 or 1:5;
+* Some can only be 1:1.5 or 1:2 but with a much higher win rate;
+* Some long-term allocations have large upside but can’t place a tight stop, so the price-based ratio doesn’t look “pretty.”
+
+A more realistic approach:
+
+1. Keep the **portfolio’s average payoff ratio** at a reasonable level, e.g., maintain 1:2+ over the long run;
+2. Reduce or skip very poor structures (near 1:1 or worse);
+3. For great structures, you can raise position size moderately (as long as total risk stays controlled).
+
+> The core is still:
+> **the system’s overall expectancy is positive**, not that every trade is perfectly “qualified.”
+
+## Summary
+
+* Risk–reward ratio = **potential reward ÷ potential loss**. At its core, it asks:
+
+  > “Is this trade worth the risk I’m taking?”
+* A sensible structure is usually at least near **1:2**, ideally **1:3** or higher;
+* Win rate alone is unreliable—you must combine it with payoff ratio and use **expectancy** to judge whether a system has a long-run edge;
+* Using R-multiples to standardize per-trade risk helps with **position sizing** and **performance statistics**;
+* You don’t need perfection in every trade—the key is the **portfolio’s average structure and execution discipline**;
+* A truly good system is one where even after a string of losses, you still know:
+
+  > “Statistically, over the long run, this is still an edge.”
+
+## Further Reading
+
+* Related resources:
+
+  * Tools such as “trade expectancy calculators” and “risk–reward calculators” on broker platforms, trading platforms, and quant communities can help you import and analyze your historical trades for payoff ratio and win rate.
+  * Investor-education articles on “understanding payoff ratio and win rate” and “how to set stops and targets” can serve as practical references.
+
+* Recommended books or articles:
+
+  * Van K. Tharp, *Trade Your Way to Financial Freedom* — systematic coverage of R-multiples, risk–reward, and expectancy; a classic on risk management.
+  * *Way of the Turtle* — demonstrates building rule-based systems with **fixed risk units + mechanical stops and targets**.
+  * Mark Douglas, *Trading in the Zone* — mostly about psychology, but highly insightful on how to think about win rate vs payoff and how to stick to trading plans.
+
+---

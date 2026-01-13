@@ -1,0 +1,530 @@
+---
+
+title: Traders’ Net Position Report
+description: Interpret the COT report and analyze large players’ positions
+keywords: COT report, positions report, commercial positions, speculative positions
+
+---
+
+
+
+## Overview
+
+In derivatives markets such as futures and options, **who are the real “hands” behind price moves?**
+Many people’s first instinct is to look at candlesticks, moving averages, and indicators.
+But in some markets (especially U.S. futures), you can also access a very valuable “position health check”—
+
+> **The COT Report (Commitments of Traders)**
+
+It is published weekly by the U.S. CFTC (Commodity Futures Trading Commission) and discloses:
+
+* Different types of large participants (commercial institutions, funds, hedge capital, etc.)
+* Their **long, short, and net position changes** in major futures and options contracts
+
+Put simply:
+
+> It tells you:
+> “Over this recent period,
+> who is quietly adding longs, who is gradually adding shorts,
+> and who is slowly exiting.”
+
+Learning to read the COT report has several benefits:
+
+* Understand the broad direction of **“smart money” / hedging flows / speculative funds**
+* Combine with price to identify **medium- to long-term shifts in bull/bear forces**
+* At extremes, use **position extremes and price divergences** as a contrarian reference
+
+This section explains the COT report in a simplified, trading-friendly way, rather than an academic breakdown.
+
+---
+
+## Interpreting the COT Report
+
+### Report Structure
+
+> This section uses the traditional, classic interpretation framework. The official releases include multiple formats (e.g., “legacy” and “disaggregated” versions). Here we focus on what’s easiest to understand and apply.
+
+In the most common **“legacy COT report,”** participants are broadly grouped into three categories (for each instrument):
+
+1. **Commercials (commercial positions)**
+2. **Non-commercials (speculative positions)**
+3. **Non-reportables (small/retail positions)**
+
+Below is a breakdown.
+
+#### 1. Commercials
+
+Commercials generally refer to **institutions with direct business exposure to the underlying commodity or financial asset**, such as:
+
+* In crude oil futures: oil producers, refiners, airlines, etc.
+* In agricultural futures: farms, grain merchants, food companies
+* In metals futures: mines, smelters, industrial firms
+* In financial futures: large banks, market makers, etc.
+
+They use futures **primarily for hedging**, not pure directional bets:
+
+* Upstream producers:
+
+  * worry about future price declines → sell futures in advance to lock in selling prices → shows up as **increasing futures short positions**
+* Downstream users:
+
+  * worry about future price increases → buy futures in advance to lock in costs → shows up as **increasing futures long positions**
+
+So commercial positions have two key traits:
+
+1. **Often “counter-directional” in logic**:
+   shorts may increase at high prices (lock profits),
+   longs may increase at low prices (lock costs).
+2. More driven by **risk management**, not speculative “all in.”
+
+---
+
+#### 2. Non-commercials (speculators)
+
+This category is the **“large speculative capital”** people often refer to, including:
+
+* hedge funds
+* CTAs and systematic trading funds
+* large speculators, etc.
+
+Their goal is straightforward: **profit from price moves**.
+Therefore, their position changes often reflect:
+
+* medium- to long-term views (bullish or bearish)
+* trend-following or reversal-driven flows
+
+Generally:
+
+* a large rise in non-commercial longs → speculative capital is **net bullish**
+* a large rise in non-commercial shorts → speculative capital is **net bearish**
+* sustained **extreme net long/net short** readings → may indicate extreme sentiment and higher risk of sharp mean reversion
+
+---
+
+#### 3. Non-reportables (small/retail)
+
+These are participants whose positions **do not meet the CFTC reporting threshold**—roughly:
+
+* small and mid-sized speculators
+* fragmented/retail capital
+
+The COT report doesn’t list their positions in detail, only a summary, typically used to:
+
+* roughly gauge where “retail” sits in the overall long/short structure
+* some treat non-reportables’ net long/net short as a **contrarian indicator** (when small players are extremely bullish/bearish, think the other way)
+
+> In practice, the most commonly watched components are:
+> **Commercial positions (commercial long/short/net) + Non-commercial positions (speculative long/short/net)** and how they change.
+
+---
+
+### Analysis Methods
+
+In practice, COT is most often used in two ways:
+
+1. Look at **position extremes** (extreme net long/net short)
+2. Look at **divergence between price and net positions**
+
+#### 1. Extremes: be cautious when positioning becomes “too one-sided”
+
+Historically, many markets exhibit a pattern:
+
+> When a major participant group’s **net position reaches (or approaches) historical extremes** in one direction,
+> it often coincides with the **late stage of a trend, or near a reversal zone**.
+
+Common approach:
+
+* Build a time series of **non-commercial net long/net short**:
+
+  * compute historical percentiles (e.g., over the past 3–5 years)
+  * net longs in the 90–95th percentile+ → speculators are extremely bullish
+  * net shorts in the 90–95th percentile+ → speculators are extremely bearish
+* Cross-check price location:
+
+  * if price is also near an obvious high/low zone → heightened caution
+
+A simple illustrative scenario:
+
+* A commodity sits near multi-year lows while non-commercial net shorts hit record highs → bearish conviction is extreme
+* But price **stops making effective new lows and starts stabilizing**
+* If a bullish breakout follows, it may be driven by **short covering + trend reversal**
+
+And vice versa.
+
+> The key: an “extreme” is **not a trading signal by itself**.
+> It tells you:
+> “Most positioning is already leaning heavily one way—how much room is left is worth reconsidering.”
+
+---
+
+#### 2. Divergence: price makes new highs/lows, but positioning stops confirming
+
+A very useful concept is:
+
+> **Divergence between price and net positions.**
+
+Typical scenarios:
+
+* Price keeps making new highs, but:
+
+  * non-commercial net longs **stop making new highs, or begin to decline**
+* Or price keeps making new lows, but:
+
+  * non-commercial net shorts **stop increasing and start to fall**
+
+This may imply:
+
+* the new leg lacks incremental capital support
+* the prior trend’s “main force” has begun to gradually exit
+* the market may be entering:
+
+  * high-level distribution / top-building
+  * low-level accumulation / bottom-building
+
+Similar to “price–volume divergence,”
+**price vs. net-position divergence** in COT can be a **trend-maturity/decay signal**.
+
+---
+
+#### 3. Commercials vs. speculators: who is leaning against whom?
+
+Another common lens is:
+
+> Comparing **commercial vs. non-commercial** direction.
+
+Common heuristics (simplified):
+
+* Commercials are often **counter-trend hedgers**:
+
+  * the higher a commodity rises, the more upstream firms tend to **hedge by shorting to lock profits**
+  * the deeper it falls, the more downstream users tend to **hedge by going long to lock costs**
+* Non-commercials are often **trend-following speculators**:
+
+  * in uptrends, non-commercial net longs typically rise
+  * in downtrends, non-commercial net shorts typically rise
+
+So when you see:
+
+* non-commercial net longs at extreme highs
+* while commercial net shorts also expand significantly
+  → “industry hedgers” and “speculative funds” are clearly opposing each other
+
+You should pay close attention to whether the trend is entering a **late-stage battle phase**—
+if the market reverses, the resulting squeeze can be more violent.
+
+> Note:
+> This is **general experience**. Different instruments, cycles, and macro regimes can behave differently.
+> Always combine with instrument-specific characteristics and fundamentals—don’t apply mechanically.
+
+---
+
+## Core Concepts
+
+When using the COT report, keep these points in mind:
+
+### 1. COT is a slow, weekly tool
+
+* COT is updated weekly—**it is not an intraday tool**
+* It is better suited to:
+
+  * analyzing **medium/long-term positioning structure**
+  * making **big-picture bias calls / filtering noise**
+
+So don’t use COT to:
+
+* decide whether tomorrow is up or down
+* trade ultra-short timeframes of minutes/hours
+
+Use it to answer:
+
+> “Over the next few weeks to months, where is big money positioned, and where are the major risks likely to be?”
+
+---
+
+### 2. Focus on net positions, not just longs or shorts alone
+
+COT shows both **long positions** and **short positions**.
+A more commonly used measure is:
+
+> **Net position = long positions - short positions**
+
+For example:
+
+* non-commercial longs: 100,000 contracts
+* non-commercial shorts: 30,000 contracts
+* non-commercial net long = 70,000
+
+The key is not:
+
+* “100,000 longs—wow”
+
+but:
+
+* where that net long sits **relative to history**:
+
+  * ordinary?
+  * or higher than 95% of readings over the past 5 years (extremely bullish)?
+
+---
+
+### 3. COT is a snapshot of “who is doing what,” not a “face-up hand”
+
+At its core, COT is:
+
+* a **weekly snapshot** of large participants’ position structure
+
+What you can see:
+
+* who is net long or net short
+* how much changed versus last week
+
+What you cannot see:
+
+* each player’s **specific strategy** (hedge/speculation/arbitrage)
+* their **stops / targets / risk models**
+* their **time horizon** (weeks, months, or years)
+
+So COT is best used for:
+
+* **macro-level context** (sentiment, structure, extremes)
+* not “non-commercial net longs increased → blindly buy right now”
+
+---
+
+### 4. COT details vary by market and report type
+
+In disaggregated versions, categories can be more granular, for example (just for intuition):
+
+* Commodities:
+  producers/merchants/processors/users, swap dealers, managed money, etc.
+* Financial futures:
+  dealer/intermediary, asset manager/institutional, leveraged funds, other reportables, etc.
+
+These help distinguish:
+
+* hedging vs. speculation vs. swap hedging
+  But for beginners and most practical use, the broad framework of
+  **commercial vs. non-commercial vs. non-reportable** is sufficient.
+
+---
+
+## Practical Applications
+
+### Case 1: Extreme non-commercial net longs + high-level consolidation
+
+**Hypothetical (simplified) scenario:**
+
+* A commodity rises from 50 to 90 in a clear uptrend
+* COT shows:
+
+  * non-commercial net longs **keep rising and hit record highs** around 80–90
+  * commercial net shorts also rise significantly at high levels (producers hedging actively)
+* Over the next few weeks:
+
+  * price makes marginal new highs (90–92) but lacks upside drive
+  * COT shows non-commercial net longs **stop increasing and slightly decline**
+
+**Interpretation:**
+
+* speculators are **extremely net long** at highs—positioning is crowded
+* commercial hedging shorts rise, suggesting industry players prefer **locking high prices and reducing risk**
+* price struggles to push higher under this extreme structure
+
+**Trade thinking (for reference only):**
+
+* For existing longs:
+
+  * treat this as a **risk-increase signal**, reduce gradually and raise stops
+* For potential shorts:
+
+  * watch for:
+
+    * **high-volume rejection** at key resistance
+    * topping patterns / gaps / blow-off signs
+  * only probe shorts after price action confirms—don’t short purely because COT is extreme.
+
+---
+
+### Case 2: New price lows + non-commercial net shorts stop confirming (divergence)
+
+**Hypothetical scenario:**
+
+* An instrument drops from 100 to 60
+* In the 70–60 zone, price keeps making new lows, but:
+
+  * non-commercial net shorts already hit multi-year extremes near 70
+  * during the move from 70 → 60, net shorts **stop increasing and gradually decline**
+
+**Interpretation:**
+
+* shorts **do not add aggressively** even as price makes new lows
+* some shorts may be **taking profits and reducing**
+* the decline may continue by inertia, but **capital is no longer actively “pushing” it**
+
+If at the same time:
+
+* volume contracts as price makes new lows
+* COT shows shorts reducing while commercial longs moderately increase
+* price shows stabilization near key support
+
+then this can be treated as an important piece of a **bottom-building phase**.
+
+**In practice:**
+
+* this is not a “slam the buy button” signal
+* it’s better as:
+
+  * a cue that shorts may be done pressing → gradually lock profits
+  * a cue for longs to start paying attention → look for technical confirmation and small-size probes
+
+---
+
+### Case 3: Position structure context in equity index / FX futures
+
+In equity index and currency futures, COT is often used to:
+
+* compare **institutional flows vs. leveraged flows**
+* analyze shifts in **risk-off / risk-on** conditions over time
+
+For example (conceptual only):
+
+* Over a period, in equity index futures:
+
+  * “asset manager” positions keep building net longs
+  * “leveraged funds” keep building net shorts
+* If price rises while volatility compresses:
+
+  * it may imply:
+
+    * longer-term money is building exposure
+    * shorter-term leveraged money is hedging via futures or running tactical shorts
+
+This helps you:
+
+* understand why sometimes “the index rises, yet futures shorts also increase”
+* avoid simplistic interpretations like “long = bullish, short = bearish” in a linear way
+
+---
+
+## Common Questions
+
+### Q1: The COT report is delayed—can it still be useful?
+
+Yes, COT has a time lag (it typically reflects last week’s data), but **it was never meant for predicting tomorrow’s tape**.
+
+Think of it this way:
+
+* Candlesticks tell you: “how much price moved over recent days”
+* COT tells you: “during that move, what different large participants did with their positions”
+
+It remains valuable for:
+
+* medium/long-term analysis (weeks to months)
+* many systematic and global macro funds use COT as an important long-horizon factor
+
+As long as you **don’t use it to forecast tomorrow’s intraday move**, the lag is not fatal.
+
+---
+
+### Q2: COT seems complex—do beginners need it?
+
+In one sentence:
+
+> **You don’t need to go deep immediately, but it’s absolutely worth understanding the basics.**
+
+Reasons:
+
+1. It trains you to look at markets through **“who is trading”**, not just price
+2. For macro assets like commodities, FX, rates, and equity indices:
+
+   * COT is one of the few public datasets showing “large position structure”
+3. You don’t necessarily need to build indicators or scrape data yourself:
+
+   * many sites and research notes already visualize COT
+     (price + non-commercial net positions + historical extremes, etc.)
+
+For most traders:
+
+* at the beginner stage:
+
+  * understanding “commercial vs. non-commercial net long/net short” and their trend of change is already enough
+* at the advanced stage:
+
+  * if you run cross-asset allocation from a global macro perspective, you can dig into finer categories
+
+---
+
+### Q3: Can I build a trading system using only the COT report?
+
+Not recommended.
+
+COT is valuable, but its characteristics mean:
+
+* low update frequency (weekly)
+* more about **structure, sentiment, and extremes**
+* hard to serve as the sole signal of a **complete trading system**
+
+A more realistic approach:
+
+* treat COT as a **medium/long-term “context filter”**:
+
+  * helps filter out “extreme counter-trend” impulses
+  * when extremes/divergences appear, reminds you to **reduce risk / adjust expectations**
+* for actual entries/exits, still combine:
+
+  * price structure (trend, support/resistance, patterns)
+  * volume/volatility
+  * fundamental events
+  * your own risk control and position-sizing rules
+
+In other words:
+
+> COT is great as a **map**,
+> but which trail you take and where you camp still depends on the terrain (price) and the weather (volatility, news).
+
+---
+
+## Summary
+
+* The **COT report** is a weekly positions report published by the CFTC, revealing:
+
+  * commercials (hedgers)
+  * large non-commercial capital (speculators)
+  * small non-reportables
+    and their long, short, and net position structure across major futures/options.
+* Classic interpretation framework:
+
+  * **Commercials**: primarily hedging; often add shorts at highs and add longs at lows
+  * **Non-commercials**: more trend-oriented speculation; net position changes reflect sentiment and medium/long-term bias
+  * **Non-reportables**: a rough proxy for “retail,” sometimes used as a contrarian reference
+* Core usage methods:
+
+  * **Extreme analysis**: when net longs/net shorts hit historical extremes, beware late-trend conditions
+  * **Divergence analysis**: price makes new highs/lows but net positions stop confirming → beware trend decay
+  * **Structure comparison**: commercials vs. non-commercials—do they sharply oppose at key levels?
+* The right way to use COT:
+
+  * treat it as a **supporting tool for medium/long-term sentiment and structure**
+  * combine with price, volume, patterns, and fundamentals
+  * don’t treat it as a “tomorrow up/down predictor,” and don’t use it as a standalone short-term “buy/sell command.”
+
+If you can understand—in a macro sense—who is buying, who is selling, and who is exiting,
+your trading is no longer just a conversation with candlesticks; it becomes a conversation with **the market participants themselves**.
+
+---
+
+## Further Reading
+
+* Related resource links
+
+  * The CFTC official *Commitments of Traders* section, where you can download raw COT data and read report documentation (legacy, disaggregated, supplemental reports, etc.).
+  * Data/chart sites that provide COT visualizations (price + net positions + historical percentile extremes), useful for daily monitoring and review.
+  * Weekly “COT report interpretation” notes from brokers, futures firms, and macro strategy research shops, which often provide structure analysis and strategy takeaways for key instruments.
+
+* Recommended books or articles
+
+  * *Technical Analysis of the Futures Markets* — John J. Murphy (John J. Murphy)
+    While focused on technical analysis, its chapters on futures market participants, positioning, and trends help explain the logic behind COT.
+  * Specialized books and research papers on *Commitments of Traders*
+    There are dedicated works studying how to quantify COT into trading factors and their statistical properties across markets—useful for advanced reading.
+  * Chapters on “positioning structure” and “hedgers vs. speculators” in global macro and futures-strategy books/columns, helping you integrate COT from a single dataset into a broader macro trading framework.
